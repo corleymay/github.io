@@ -11,17 +11,19 @@
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
-    --forest:    #1e3a1f;
-    --fern:      #2d5a2e;
-    --leaf:      #4a7c3f;
-    --sage:      #7aab6d;
-    --mist:      #b8d4a8;
-    --cream:     #f5f0e8;
-    --parchment: #ede6d6;
-    --warm-white:#faf8f4;
-    --ink:       #1c1c17;
-    --bark:      #4a3d28;
-    --clay:      #c4965a;
+    --forest:      #1e3a1f;
+    --fern:        #2d5a2e;
+    --leaf:        #4a7c3f;
+    --sage:        #7aab6d;
+    --mist:        #b8d4a8;
+    --cream:       #f5f0e8;
+    --parchment:   #ede6d6;
+    --warm-white:  #faf8f4;
+    --ink:         #1c1c17;
+    --bark:        #4a3d28;
+    --clay:        #c4965a;
+    --honeysuckle: #f5c842;
+    --cornflower:  #6b9fd4;
   }
 
   html { scroll-behavior: smooth; }
@@ -399,54 +401,102 @@
 
   <!-- botanical bg pattern -->
   <svg class="hero-bg" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
-    <!-- large fern fronds -->
+    <!-- green foliage strokes -->
     <g stroke="#7aab6d" stroke-width="1.5" fill="none">
-      <!-- frond 1 top right -->
       <path d="M900,50 C880,150 820,200 750,300"/>
       <path d="M900,50 C920,100 870,140 820,200"/>
-      <path d="M900,50 C940,90 930,160 880,240"/>
-      <!-- leaflets along frond 1 -->
       <path d="M870,110 C850,95 830,100 825,115"/>
       <path d="M855,135 C835,118 812,125 808,142"/>
       <path d="M838,165 C815,148 790,157 787,175"/>
-      <path d="M820,197 C794,178 768,190 766,210"/>
-      <!-- frond 2 bottom right -->
       <path d="M1150,400 C1100,450 1000,480 900,550"/>
-      <path d="M1150,400 C1140,460 1080,490 1020,530"/>
       <path d="M1060,420 C1040,400 1015,408 1012,425"/>
       <path d="M1025,450 C1002,430 975,440 973,458"/>
-      <path d="M990,482 C965,460 938,472 937,492"/>
-      <!-- leaf cluster top left -->
       <path d="M50,80 C90,60 130,70 140,100"/>
       <path d="M50,80 C70,110 60,145 40,160"/>
       <path d="M50,80 C20,100 10,135 30,155"/>
       <ellipse cx="95" cy="75" rx="28" ry="14" transform="rotate(-20,95,75)"/>
       <ellipse cx="55" cy="120" rx="24" ry="11" transform="rotate(70,55,120)"/>
       <ellipse cx="25" cy="120" rx="22" ry="10" transform="rotate(110,25,120)"/>
-      <!-- stem lines leaf cluster -->
-      <line x1="95" y1="75" x2="50" y2="80"/>
-      <line x1="55" y1="120" x2="50" y2="80"/>
-      <line x1="25" y1="120" x2="50" y2="80"/>
-      <!-- scattered leaves mid left -->
       <ellipse cx="80" cy="380" rx="35" ry="16" transform="rotate(30,80,380)"/>
-      <ellipse cx="50" cy="420" rx="30" ry="13" transform="rotate(60,50,420)"/>
-      <line x1="80" y1="380" x2="50" y2="420"/>
-      <!-- bottom left botanical -->
       <path d="M100,700 C140,660 190,650 220,680"/>
       <path d="M100,700 C80,660 90,620 120,610"/>
-      <path d="M100,700 C130,720 160,710 170,690"/>
       <ellipse cx="160" cy="660" rx="32" ry="14" transform="rotate(-15,160,660)"/>
       <ellipse cx="108" cy="650" rx="28" ry="12" transform="rotate(75,108,650)"/>
-      <ellipse cx="138" cy="710" rx="30" ry="13" transform="rotate(10,138,710)"/>
     </g>
-    <!-- small dot accents -->
-    <g fill="#7aab6d">
-      <circle cx="320" cy="120" r="2.5"/>
-      <circle cx="340" cy="108" r="1.8"/>
-      <circle cx="308" cy="135" r="1.5"/>
-      <circle cx="850" cy="600" r="2.5"/>
-      <circle cx="870" cy="588" r="1.8"/>
-      <circle cx="835" cy="614" r="1.5"/>
+    <!-- honeysuckle yellow flowers — top right cluster -->
+    <g opacity="0.9">
+      <!-- trumpet 1 -->
+      <path d="M960,80 C955,65 948,58 945,55 C942,58 938,65 935,80 C940,78 950,78 960,80Z" fill="#f5c842"/>
+      <path d="M945,55 C943,48 944,38 945,32" stroke="#c49a0a" stroke-width="1.2" fill="none"/>
+      <circle cx="945" cy="30" r="3" fill="#e8a800"/>
+      <!-- trumpet 2 -->
+      <path d="M985,110 C978,95 970,88 967,85 C964,88 960,96 955,110 C962,108 975,108 985,110Z" fill="#f5c842"/>
+      <path d="M967,85 C965,78 966,68 967,62" stroke="#c49a0a" stroke-width="1.2" fill="none"/>
+      <circle cx="967" cy="60" r="3" fill="#e8a800"/>
+      <!-- trumpet 3 small -->
+      <path d="M1010,65 C1005,54 999,48 997,46 C995,48 991,55 987,65 C992,63 1003,63 1010,65Z" fill="#fad555"/>
+      <path d="M997,46 C995,40 996,32 997,27" stroke="#c49a0a" stroke-width="1" fill="none"/>
+      <circle cx="997" cy="25" r="2.5" fill="#e8a800"/>
+    </g>
+    <!-- cornflower blue flowers — bottom right -->
+    <g opacity="0.85">
+      <!-- cornflower 1 -->
+      <g transform="translate(1080,520)">
+        <circle cx="0" cy="0" r="5" fill="#4a7fc1"/>
+        <path d="M0,-14 C-2,-10 -5,-6 -5,0 C-5,2 -2,4 0,4 C2,4 5,2 5,0 C5,-6 2,-10 0,-14Z" fill="#6b9fd4"/>
+        <path d="M-14,0 C-10,-2 -6,-5 0,-5 C2,-5 4,-2 4,0 C4,2 2,5 0,5 C-6,5 -10,2 -14,0Z" fill="#6b9fd4"/>
+        <path d="M0,14 C2,10 5,6 5,0 C5,-2 2,-4 0,-4 C-2,-4 -5,-2 -5,0 C-5,6 -2,10 0,14Z" fill="#5a8fc8"/>
+        <path d="M14,0 C10,2 6,5 0,5 C-2,5 -4,2 -4,0 C-4,-2 -2,-5 0,-5 C6,-5 10,-2 14,0Z" fill="#5a8fc8"/>
+        <path d="M-10,-10 C-8,-6 -6,-3 0,-3 C2,-1 2,2 -1,4 C-5,2 -8,-2 -10,-10Z" fill="#7aaee0"/>
+        <path d="M10,-10 C8,-6 6,-3 0,-3 C-2,-1 -2,2 1,4 C5,2 8,-2 10,-10Z" fill="#7aaee0"/>
+        <path d="M-10,10 C-6,8 -3,5 -3,0 C-1,-2 2,-2 4,1 C2,5 -2,8 -10,10Z" fill="#7aaee0"/>
+        <path d="M10,10 C6,8 3,5 3,0 C1,-2 -2,-2 -4,1 C-2,5 2,8 10,10Z" fill="#7aaee0"/>
+      </g>
+      <!-- cornflower 2 smaller -->
+      <g transform="translate(1040,570)">
+        <circle cx="0" cy="0" r="4" fill="#3d6ea8"/>
+        <path d="M0,-11 C-2,-8 -4,-5 -4,0 C-4,1.5 -1.5,3 0,3 C1.5,3 4,1.5 4,0 C4,-5 2,-8 0,-11Z" fill="#6b9fd4"/>
+        <path d="M-11,0 C-8,-2 -5,-4 0,-4 C1.5,-4 3,-1.5 3,0 C3,1.5 1.5,4 0,4 C-5,4 -8,2 -11,0Z" fill="#6b9fd4"/>
+        <path d="M0,11 C2,8 4,5 4,0 C4,-1.5 1.5,-3 0,-3 C-1.5,-3 -4,-1.5 -4,0 C-4,5 -2,8 0,11Z" fill="#5a8fc8"/>
+        <path d="M11,0 C8,2 5,4 0,4 C-1.5,4 -3,1.5 -3,0 C-3,-1.5 -1.5,-4 0,-4 C5,-4 8,-2 11,0Z" fill="#5a8fc8"/>
+        <path d="M-8,-8 C-6,-5 -3,-2 0,-2 C1,0 1,2 -1,3 C-4,2 -6,-1 -8,-8Z" fill="#7aaee0"/>
+        <path d="M8,-8 C6,-5 3,-2 0,-2 C-1,0 -1,2 1,3 C4,2 6,-1 8,-8Z" fill="#7aaee0"/>
+        <path d="M-8,8 C-5,6 -2,3 -2,0 C0,-1 2,-1 3,1 C2,4 -1,6 -8,8Z" fill="#7aaee0"/>
+        <path d="M8,8 C5,6 2,3 2,0 C0,-1 -2,-1 -3,1 C-2,4 1,6 8,8Z" fill="#7aaee0"/>
+      </g>
+    </g>
+    <!-- honeysuckle left side -->
+    <g opacity="0.8">
+      <path d="M160,680 C155,665 148,658 145,655 C142,658 138,665 135,680 C140,678 150,678 160,680Z" fill="#f5c842"/>
+      <path d="M145,655 C143,648 144,638 145,632" stroke="#c49a0a" stroke-width="1.2" fill="none"/>
+      <circle cx="145" cy="630" r="3" fill="#e8a800"/>
+      <path d="M188,700 C183,687 176,680 173,677 C170,680 166,688 162,700 C168,698 180,698 188,700Z" fill="#fad555"/>
+      <path d="M173,677 C171,670 172,660 173,654" stroke="#c49a0a" stroke-width="1" fill="none"/>
+      <circle cx="173" cy="652" r="2.5" fill="#e8a800"/>
+    </g>
+    <!-- cornflower top left -->
+    <g opacity="0.7" transform="translate(60,300)">
+      <circle cx="0" cy="0" r="4.5" fill="#4a7fc1"/>
+      <path d="M0,-12 C-2,-9 -4,-5 -4,0 C-4,2 -1.5,3.5 0,3.5 C1.5,3.5 4,2 4,0 C4,-5 2,-9 0,-12Z" fill="#6b9fd4"/>
+      <path d="M-12,0 C-9,-2 -5,-4 0,-4 C2,-4 3.5,-1.5 3.5,0 C3.5,1.5 2,4 0,4 C-5,4 -9,2 -12,0Z" fill="#6b9fd4"/>
+      <path d="M0,12 C2,9 4,5 4,0 C4,-2 1.5,-3.5 0,-3.5 C-1.5,-3.5 -4,-2 -4,0 C-4,5 -2,9 0,12Z" fill="#5a8fc8"/>
+      <path d="M12,0 C9,2 5,4 0,4 C-2,4 -3.5,1.5 -3.5,0 C-3.5,-1.5 -2,-4 0,-4 C5,-4 9,-2 12,0Z" fill="#5a8fc8"/>
+      <path d="M-8,-8 C-6,-5 -3,-2 0,-2 C1,0 1,2 -1,3 C-4,2 -6,-1 -8,-8Z" fill="#7aaee0"/>
+      <path d="M8,-8 C6,-5 3,-2 0,-2 C-1,0 -1,2 1,3 C4,2 6,-1 8,-8Z" fill="#7aaee0"/>
+      <path d="M-8,8 C-5,6 -2,3 -2,0 C0,-1 2,-1 3,1 C2,4 -1,6 -8,8Z" fill="#7aaee0"/>
+      <path d="M8,8 C5,6 2,3 2,0 C0,-1 -2,-1 -3,1 C-2,4 1,6 8,8Z" fill="#7aaee0"/>
+    </g>
+    <!-- scattered dot accents in all three colors -->
+    <g>
+      <circle cx="320" cy="120" r="2.5" fill="#7aab6d"/>
+      <circle cx="340" cy="108" r="2" fill="#f5c842"/>
+      <circle cx="308" cy="135" r="1.5" fill="#6b9fd4"/>
+      <circle cx="850" cy="600" r="2.5" fill="#7aab6d"/>
+      <circle cx="870" cy="585" r="2" fill="#f5c842"/>
+      <circle cx="838" cy="614" r="1.8" fill="#6b9fd4"/>
+      <circle cx="500" cy="50" r="1.8" fill="#f5c842"/>
+      <circle cx="520" cy="65" r="1.5" fill="#7aab6d"/>
+      <circle cx="490" cy="70" r="2" fill="#6b9fd4"/>
     </g>
   </svg>
 
@@ -459,66 +509,168 @@
     <a href="#work" class="hero-cta">See the work</a>
   </div>
 
-  <!-- botanical illustration -->
+  <!-- botanical illustration: bouquet -->
   <div class="hero-illustration">
-    <svg viewBox="0 0 340 420" xmlns="http://www.w3.org/2000/svg" width="340" height="420">
-      <!-- large central stem -->
-      <path d="M170,400 C170,350 165,280 170,180 C172,120 168,80 172,40"
-            stroke="#4a7c3f" stroke-width="2" fill="none" stroke-linecap="round"/>
-      <!-- large leaves left -->
-      <path d="M170,280 C130,255 95,248 88,270 C82,292 120,305 170,280Z"
-            fill="#2d5a2e" opacity="0.9"/>
-      <path d="M170,280 C130,255 88,270 170,280Z"
-            fill="none" stroke="#4a7c3f" stroke-width="1"/>
-      <line x1="170" y1="280" x2="105" y2="268" stroke="#4a7c3f" stroke-width="0.8" opacity="0.7"/>
-      <!-- vein lines left leaf -->
-      <path d="M148,272 C138,268 130,268 125,272" stroke="#4a7c3f" stroke-width="0.6" fill="none" opacity="0.5"/>
-      <path d="M130,276 C120,273 113,274 110,277" stroke="#4a7c3f" stroke-width="0.6" fill="none" opacity="0.5"/>
+    <svg viewBox="0 0 360 460" xmlns="http://www.w3.org/2000/svg" width="340" height="430">
 
-      <!-- large leaves right -->
-      <path d="M170,240 C210,215 248,210 254,232 C260,254 220,268 170,240Z"
-            fill="#2d5a2e" opacity="0.85"/>
-      <line x1="170" y1="240" x2="240" y2="228" stroke="#4a7c3f" stroke-width="0.8" opacity="0.7"/>
-      <path d="M195,232 C205,228 212,228 216,232" stroke="#4a7c3f" stroke-width="0.6" fill="none" opacity="0.5"/>
+      <!-- ── STEMS ── -->
+      <!-- main center stem -->
+      <path d="M180,420 C180,380 178,320 175,250 C173,200 170,160 172,100"
+            stroke="#3a6e35" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <!-- left honeysuckle stem -->
+      <path d="M175,300 C155,270 130,245 108,210"
+            stroke="#3a6e35" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <!-- right honeysuckle stem -->
+      <path d="M176,260 C200,235 228,218 250,190"
+            stroke="#3a6e35" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <!-- left cornflower stem -->
+      <path d="M178,200 C155,185 128,172 100,155"
+            stroke="#3a6e35" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <!-- right cornflower stem -->
+      <path d="M174,170 C198,155 222,145 250,135"
+            stroke="#3a6e35" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <!-- small side stems -->
+      <path d="M177,340 C162,328 145,325 130,330"
+            stroke="#4a7c3f" stroke-width="1" fill="none" stroke-linecap="round"/>
+      <path d="M176,310 C192,298 210,295 226,300"
+            stroke="#4a7c3f" stroke-width="1" fill="none" stroke-linecap="round"/>
 
-      <!-- mid leaves left -->
-      <path d="M170,195 C138,175 110,172 106,190 C102,208 135,218 170,195Z"
+      <!-- ── LARGE LEAVES ── -->
+      <path d="M175,300 C148,280 118,275 112,292 C106,310 140,318 175,300Z"
+            fill="#2d5a2e" opacity="0.92"/>
+      <line x1="175" y1="300" x2="120" y2="290" stroke="#4a7c3f" stroke-width="0.8" opacity="0.6"/>
+      <path d="M175,268 C205,248 238,244 242,262 C246,280 212,285 175,268Z"
+            fill="#2d5a2e" opacity="0.88"/>
+      <line x1="175" y1="268" x2="228" y2="258" stroke="#4a7c3f" stroke-width="0.8" opacity="0.6"/>
+      <path d="M177,230 C150,214 122,211 118,226 C114,241 146,248 177,230Z"
             fill="#3a6e35" opacity="0.9"/>
-      <line x1="170" y1="195" x2="118" y2="185" stroke="#5a8c50" stroke-width="0.8" opacity="0.6"/>
-
-      <!-- mid leaves right -->
-      <path d="M170,165 C200,143 228,141 230,158 C232,175 202,182 170,165Z"
+      <line x1="177" y1="230" x2="128" y2="222" stroke="#5a8c50" stroke-width="0.8" opacity="0.55"/>
+      <path d="M176,195 C202,178 228,175 230,190 C232,205 206,210 176,195Z"
             fill="#3a6e35" opacity="0.85"/>
-      <line x1="170" y1="165" x2="215" y2="155" stroke="#5a8c50" stroke-width="0.8" opacity="0.6"/>
 
-      <!-- upper small leaves -->
-      <path d="M170,130 C148,115 130,114 128,126 C126,138 148,143 170,130Z"
-            fill="#4a7c3f" opacity="0.9"/>
-      <path d="M172,110 C192,96 208,95 208,107 C208,119 190,122 172,110Z"
-            fill="#4a7c3f" opacity="0.85"/>
+      <!-- small accent leaves -->
+      <path d="M130,330 C118,322 108,324 108,333 C108,342 120,342 130,330Z"
+            fill="#4a7c3f" opacity="0.7"/>
+      <path d="M226,300 C237,291 246,292 245,302 C244,312 234,311 226,300Z"
+            fill="#4a7c3f" opacity="0.65"/>
+      <path d="M172,155 C155,145 140,147 140,157 C140,167 157,166 172,155Z"
+            fill="#4a7c3f" opacity="0.75"/>
+      <path d="M176,138 C192,128 206,130 205,140 C204,150 190,149 176,138Z"
+            fill="#4a7c3f" opacity="0.7"/>
 
-      <!-- tiny top leaves -->
-      <path d="M171,82 C158,72 148,71 148,80 C148,89 160,91 171,82Z"
-            fill="#7aab6d" opacity="0.9"/>
-      <path d="M171,68 C183,59 192,58 191,67 C190,76 181,77 171,68Z"
-            fill="#7aab6d" opacity="0.85"/>
+      <!-- ── HONEYSUCKLE FLOWERS (yellow) ── -->
+      <!-- Left honeysuckle cluster at ~(108,210) -->
+      <!-- flower 1: main trumpet facing left-up -->
+      <path d="M108,210 C96,198 88,190 84,186 C82,190 82,198 86,208 C90,218 100,218 108,210Z"
+            fill="#f5c842"/>
+      <path d="M108,210 C100,200 96,192 94,188" stroke="#c49a0a" stroke-width="1" fill="none"/>
+      <path d="M84,186 C80,180 78,172 80,166" stroke="#3a6e35" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+      <circle cx="80" cy="164" r="3.5" fill="#e8a800"/>
+      <circle cx="76" cy="160" r="2" fill="#fad555"/>
+      <!-- flower 2: slightly drooping -->
+      <path d="M108,210 C110,196 110,186 108,180 C104,184 100,192 98,204 C101,210 105,212 108,210Z"
+            fill="#fad555"/>
+      <path d="M108,180 C108,172 110,163 112,157" stroke="#3a6e35" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+      <circle cx="112" cy="155" r="3" fill="#e8a800"/>
+      <!-- flower 3: bud -->
+      <path d="M94,220 C90,214 90,208 94,206 C98,208 100,214 98,220Z" fill="#f5c842" opacity="0.8"/>
+      <path d="M94,206 C93,198 94,190 95,185" stroke="#3a6e35" stroke-width="1" fill="none" stroke-linecap="round"/>
+      <!-- stamens on flower 1 -->
+      <line x1="86" y1="196" x2="79" y2="188" stroke="#c49a0a" stroke-width="0.8"/>
+      <circle cx="79" cy="187" r="1.5" fill="#e8a800"/>
+      <line x1="90" y1="193" x2="84" y2="184" stroke="#c49a0a" stroke-width="0.8"/>
+      <circle cx="84" cy="183" r="1.5" fill="#e8a800"/>
 
-      <!-- small accent leaves scattered -->
-      <path d="M155,320 C142,312 132,313 133,322 C134,331 145,332 155,320Z"
-            fill="#4a7c3f" opacity="0.6"/>
-      <path d="M185,340 C196,330 204,330 203,340 C202,350 192,350 185,340Z"
-            fill="#4a7c3f" opacity="0.5"/>
+      <!-- Right honeysuckle cluster at ~(250,190) -->
+      <path d="M250,190 C264,178 272,170 276,166 C274,170 274,178 270,188 C266,198 256,198 250,190Z"
+            fill="#f5c842"/>
+      <path d="M276,166 C280,160 282,152 280,146" stroke="#3a6e35" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+      <circle cx="280" cy="144" r="3.5" fill="#e8a800"/>
+      <circle cx="284" cy="140" r="2" fill="#fad555"/>
+      <path d="M250,190 C250,176 250,166 252,160 C256,164 260,172 262,184 C260,190 255,192 250,190Z"
+            fill="#fad555"/>
+      <path d="M252,160 C252,152 250,143 248,137" stroke="#3a6e35" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+      <circle cx="248" cy="135" r="3" fill="#e8a800"/>
+      <path d="M262,200 C266,194 266,188 262,186 C258,188 256,194 258,200Z" fill="#f5c842" opacity="0.8"/>
+      <!-- stamens -->
+      <line x1="270" y1="176" x2="277" y2="168" stroke="#c49a0a" stroke-width="0.8"/>
+      <circle cx="277" cy="167" r="1.5" fill="#e8a800"/>
+      <line x1="266" y1="173" x2="272" y2="164" stroke="#c49a0a" stroke-width="0.8"/>
+      <circle cx="272" cy="163" r="1.5" fill="#e8a800"/>
 
-      <!-- botanical dots / berries -->
-      <circle cx="164" cy="36" r="4" fill="#b8d4a8"/>
-      <circle cx="174" cy="30" r="3" fill="#7aab6d"/>
-      <circle cx="178" cy="40" r="2.5" fill="#b8d4a8"/>
+      <!-- top honeysuckle on main stem -->
+      <path d="M172,100 C162,86 154,76 150,70 C148,75 148,84 152,95 C156,106 165,106 172,100Z"
+            fill="#f5c842"/>
+      <path d="M150,70 C148,62 148,52 150,46" stroke="#3a6e35" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+      <circle cx="150" cy="44" r="3.5" fill="#e8a800"/>
+      <path d="M172,100 C178,86 180,74 178,66" stroke="#3a6e35" stroke-width="1.2" fill="none"/>
+      <circle cx="178" cy="64" r="3" fill="#fad555"/>
+      <!-- stamens top -->
+      <line x1="155" y1="82" x2="148" y2="73" stroke="#c49a0a" stroke-width="0.8"/>
+      <circle cx="148" cy="72" r="1.5" fill="#e8a800"/>
+      <line x1="160" y1="80" x2="154" y2="70" stroke="#c49a0a" stroke-width="0.8"/>
+      <circle cx="154" cy="69" r="1.5" fill="#e8a800"/>
 
-      <!-- ground roots suggestion -->
-      <path d="M170,400 C155,390 140,392 130,405"
-            stroke="#1e3a1f" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.4"/>
-      <path d="M170,400 C182,390 198,393 208,406"
-            stroke="#1e3a1f" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.4"/>
+      <!-- ── CORNFLOWERS (blue) ── -->
+      <!-- Left cornflower at ~(100,155) -->
+      <g transform="translate(100,155)">
+        <circle cx="0" cy="0" r="6" fill="#3d6ea8"/>
+        <!-- outer petals — 8 petals, each a tapered shape -->
+        <path d="M0,-18 C-3,-13 -5,-8 -5,0 C-5,2 -2,5 0,5 C2,5 5,2 5,0 C5,-8 3,-13 0,-18Z" fill="#6b9fd4"/>
+        <path d="M-18,0 C-13,-3 -8,-5 0,-5 C2,-5 5,-2 5,0 C5,2 2,5 0,5 C-8,5 -13,3 -18,0Z" fill="#6b9fd4"/>
+        <path d="M0,18 C3,13 5,8 5,0 C5,-2 2,-5 0,-5 C-2,-5 -5,-2 -5,0 C-5,8 -3,13 0,18Z" fill="#5a8fc8"/>
+        <path d="M18,0 C13,3 8,5 0,5 C-2,5 -5,2 -5,0 C-5,-2 -2,-5 0,-5 C8,-5 13,-3 18,0Z" fill="#5a8fc8"/>
+        <path d="M-13,-13 C-10,-8 -7,-4 0,-4 C2,-1 2,3 -2,5 C-6,3 -9,-2 -13,-13Z" fill="#7aaee0"/>
+        <path d="M13,-13 C10,-8 7,-4 0,-4 C-2,-1 -2,3 2,5 C6,3 9,-2 13,-13Z" fill="#7aaee0"/>
+        <path d="M-13,13 C-8,10 -4,7 -4,0 C-1,-2 3,-2 5,2 C3,6 -2,9 -13,13Z" fill="#7aaee0"/>
+        <path d="M13,13 C8,10 4,7 4,0 C1,-2 -3,-2 -5,2 C-3,6 2,9 13,13Z" fill="#7aaee0"/>
+        <!-- center detail -->
+        <circle cx="0" cy="0" r="4" fill="#2a5080"/>
+        <circle cx="-1" cy="-1" r="1.5" fill="#4a7fc1"/>
+      </g>
+
+      <!-- Right cornflower at ~(250,135) -->
+      <g transform="translate(250,135)">
+        <circle cx="0" cy="0" r="5.5" fill="#3d6ea8"/>
+        <path d="M0,-16 C-3,-12 -4.5,-7 -4.5,0 C-4.5,2 -2,4.5 0,4.5 C2,4.5 4.5,2 4.5,0 C4.5,-7 3,-12 0,-16Z" fill="#6b9fd4"/>
+        <path d="M-16,0 C-12,-3 -7,-4.5 0,-4.5 C2,-4.5 4.5,-2 4.5,0 C4.5,2 2,4.5 0,4.5 C-7,4.5 -12,3 -16,0Z" fill="#6b9fd4"/>
+        <path d="M0,16 C3,12 4.5,7 4.5,0 C4.5,-2 2,-4.5 0,-4.5 C-2,-4.5 -4.5,-2 -4.5,0 C-4.5,7 -3,12 0,16Z" fill="#5a8fc8"/>
+        <path d="M16,0 C12,3 7,4.5 0,4.5 C-2,4.5 -4.5,2 -4.5,0 C-4.5,-2 -2,-4.5 0,-4.5 C7,-4.5 12,-3 16,0Z" fill="#5a8fc8"/>
+        <path d="M-11,-11 C-9,-7 -6,-3 0,-3 C2,-1 2,2 -2,4 C-5,2 -8,-1 -11,-11Z" fill="#7aaee0"/>
+        <path d="M11,-11 C9,-7 6,-3 0,-3 C-2,-1 -2,2 2,4 C5,2 8,-1 11,-11Z" fill="#7aaee0"/>
+        <path d="M-11,11 C-7,9 -3,6 -3,0 C-1,-2 2,-2 4,2 C2,5 -1,8 -11,11Z" fill="#7aaee0"/>
+        <path d="M11,11 C7,9 3,6 3,0 C1,-2 -2,-2 -4,2 C-2,5 1,8 11,11Z" fill="#7aaee0"/>
+        <circle cx="0" cy="0" r="3.5" fill="#2a5080"/>
+        <circle cx="-1" cy="-1" r="1.2" fill="#4a7fc1"/>
+      </g>
+
+      <!-- small cornflower bud on main stem, mid-height -->
+      <g transform="translate(172,120)">
+        <circle cx="0" cy="0" r="4" fill="#3d6ea8"/>
+        <path d="M0,-12 C-2,-9 -3,-5 -3,0 C-3,1.5 -1,3 0,3 C1,3 3,1.5 3,0 C3,-5 2,-9 0,-12Z" fill="#6b9fd4"/>
+        <path d="M-12,0 C-9,-2 -5,-3 0,-3 C1.5,-3 3,-1 3,0 C3,1 1.5,3 0,3 C-5,3 -9,2 -12,0Z" fill="#5a8fc8"/>
+        <path d="M0,12 C2,9 3,5 3,0 C3,-1.5 1,-3 0,-3 C-1,-3 -3,-1.5 -3,0 C-3,5 -2,9 0,12Z" fill="#5a8fc8"/>
+        <path d="M12,0 C9,2 5,3 0,3 C-1.5,3 -3,1 -3,0 C-3,-1 -1.5,-3 0,-3 C5,-3 9,-2 12,0Z" fill="#6b9fd4"/>
+        <circle cx="0" cy="0" r="2.5" fill="#2a5080"/>
+      </g>
+
+      <!-- ── SEED DOTS / BERRIES ── -->
+      <circle cx="172" cy="95" r="3" fill="#b8d4a8"/>
+      <circle cx="166" cy="90" r="2" fill="#7aab6d"/>
+      <circle cx="178" cy="89" r="2.5" fill="#b8d4a8"/>
+      <circle cx="170" cy="85" r="1.8" fill="#4a7c3f"/>
+
+      <!-- tiny yellow buds along stems -->
+      <circle cx="143" cy="318" r="4" fill="#f5c842" opacity="0.7"/>
+      <circle cx="139" cy="314" r="2.5" fill="#e8a800" opacity="0.7"/>
+      <circle cx="222" cy="292" r="4" fill="#f5c842" opacity="0.65"/>
+      <circle cx="226" cy="288" r="2.5" fill="#e8a800" opacity="0.65"/>
+
+      <!-- ribbon / wrap at base -->
+      <path d="M145,410 C155,400 175,395 195,400 C210,405 220,412 218,418"
+            stroke="#7aab6d" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <path d="M148,418 C158,408 177,403 196,408 C210,412 220,418 220,422"
+            stroke="#5a8c50" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.6"/>
     </svg>
   </div>
 </section>
